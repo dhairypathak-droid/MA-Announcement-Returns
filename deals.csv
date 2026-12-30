@@ -1,0 +1,31 @@
+buyer,target,ticker,index,day0,announced,value_usd_bn,payment,sector,status
+Pfizer,Allergan,PFE,^GSPC,2015-10-29,2015-11-23,160,mixed,Healthcare ,collapsed
+Bristol-Myers,Celgene ,BMY,^GSPC,2019-01-03,2019-01-03,90,mixed,Healthcare ,completed
+CVS,Aetna,CVS,^GSPC,2017-10-26,2017-12-03,77,mixed,Healthcare ,completed
+Takeda,Shire ,4502.T,^N225,2018-03-29,2018-05-08,80,mixed,Healthcare ,completed
+AbbVie,Allergan,ABBV,^GSPC,2019-06-25,2019-06-25,83,mixed,Healthcare ,completed
+Cigna,Express Scripts,CI,^GSPC,2018-03-08,2018-03-08,67,mixed,Healthcare ,completed
+Anthem,Cigna,ELV,^GSPC,2015-06-15,2015-07-24,54.2,mixed,Healthcare ,collapsed
+Pfizer ,Seagen,PFE,^GSPC,2023-02-27,2023-03-13,43,cash,Healthcare ,completed
+Teva,Allergan generics,TEVA,^GSPC,2015-07-27,2015-07-27,40.5,mixed,Healthcare ,completed
+AstraZeneca ,Alexion,AZN.L,^STOXX,2020-12-14,2020-12-12,39,mixed,Healthcare ,completed
+Microsoft,Activision,MSFT,^GSPC,2022-01-18,2022-01-18,68.7,cash,Technology,completed
+Broadcom,VMware,AVGO,^GSPC,2022-05-23,2022-05-26,69,mixed,Technology,completed
+S&P Global,IHS Markit,SPGI,^GSPC,2020-11-30,2020-11-30,44,shares,Technology,completed
+Qualcomm,NXP,QCOM,^GSPC,2016-09-29,2016-10-27,47,cash,Technology,collapsed
+FIS ,Worldpay,FIS,^GSPC,2019-03-18,2019-03-18,43,mixed,Technology,completed
+Nvidia ,Arm,NVDA,^GSPC,2020-07-22,2020-09-13,40,mixed,Technology,collapsed
+AT&T ,Time Warner ,T,^GSPC,2016-10-20,2016-10-22,108.7,mixed,Media,completed
+Charter ,Time Warner Cable,CHTR,^GSPC,2015-05-26,2015-05-26,78.7,mixed,Media,completed
+Netflix,Warner Bros,NFLX,^GSPC,2025-10-31,2025-12-05,82.7,mixed,Media,collapsed
+Disney,21st Century Fox,DIS,^GSPC,2017-11-06,2017-12-14,66.1,shares,Media,completed
+Shell,BG,SHEL.L,^STOXX,2015-04-08,2015-04-08,82,mixed,Energy,completed
+ExxonMobil,Pioneer,XOM,^GSPC,2023-10-06,2023-10-11,64.5,shares,Energy,completed
+Chevron,Hess,CVX,^GSPC,2023-10-23,2023-10-23,60,shares,Energy,completed
+Occidental,Anadarko,OXY,^GSPC,2019-04-12,2019-05-09,57,mixed,Energy,completed
+AB InBev,SABMiller,ABI.BR,^STOXX,2015-09-16,2015-11-11,117,mixed,Consumer,completed
+Bayer,Monsanto,BAYN.DE,^STOXX,2016-05-12,2016-09-14,66,cash,Consumer,completed
+BAT,Reynolds,BATS.L,^STOXX,2016-10-21,2017-01-17,61,mixed,Consumer,completed
+Kimberly-Clark,Kenvue,KMB,^GSPC,2025-11-03,2025-11-03,48.7,mixed,Consumer,completed
+United Technologies,Raytheon,RTX,^GSPC,2019-06-10,2019-06-09,53,shares,Industrials,completed
+Union Pacific,Norfolk Southern,UNP,^GSPC,2025-07-17,2025-07-29,85,mixed,Industrials,pending 
